@@ -1,9 +1,7 @@
 @font-face { font-family: 'Montserrat'; src: url(../shared/fonts/montserrat-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: 'Figtree'; src: url(../shared/fonts/figtree-latin-wght-normal.woff2) format('woff2'); font-weight: 300 900; font-display: swap; }
-@font-face { font-family: 'Lora'; src: url(../shared/fonts/lora-latin-wght-normal.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
 
 :root { --display: 'Montserrat', sans-serif; --weight: 600; --fit: .7; --lead: 1.12; --text: 'Figtree', sans-serif; }
-:root[data-font='classic'] { --display: 'Lora', serif; --weight: 500; --fit: .78; --lead: 1.1; --text: 'Figtree', sans-serif; }
 
 :root {
   --stone: #a3114a; /* the colour hidden in the rough */

@@ -1,10 +1,7 @@
 @font-face { font-family: 'Noto Sans Sinhala'; src: url(../shared/fonts/noto-sans-sinhala-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: 'Noto Sans Sinhala'; src: url(../shared/fonts/noto-sans-sinhala-sinhala-wght-normal.woff2) format('woff2'); font-weight: 100 900; unicode-range: U+0D80-0DFF, U+200C-200D, U+25CC; font-display: swap; }
-@font-face { font-family: 'Noto Serif Sinhala'; src: url(../shared/fonts/noto-serif-sinhala-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: 'Noto Serif Sinhala'; src: url(../shared/fonts/noto-serif-sinhala-sinhala-wght-normal.woff2) format('woff2'); font-weight: 100 900; unicode-range: U+0D80-0DFF, U+200C-200D, U+25CC; font-display: swap; }
 
 :root { --display: 'Noto Sans Sinhala', sans-serif; --weight: 600; --fit: .74; --lead: 1.12; --text: 'Noto Sans Sinhala', sans-serif; }
-:root[data-font='classic'] { --display: 'Noto Serif Sinhala', serif; --weight: 500; --fit: .76; --lead: 1.12; --text: 'Noto Sans Sinhala', sans-serif; }
 
 :root { --ink: #131c33; --paper: #e9eef4; --edge: clamp(1.25rem, 4.5vw, 4.5rem); }
 /* The page takes its deep colour from the stone the visitor picks. */
