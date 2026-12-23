@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Fazal’s Gem &amp; Jewellery, Negombo: draw your ring (sample by GritTech)</title>
+    <meta name="description" content="A sample website design by GritTech for custom jewellery at Fazal’s in Negombo." />
+    <meta name="theme-color" content="#0d3b3c" />
+    <link rel="preload" href="../shared/fonts/italiana-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../shared/sample.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <div class="sample-bar">Sample design by <a href="https://grittech.lk">GritTech</a>. This is not the official website of Fazal’s Gem &amp; Jewellery.</div>
+
+    <header class="top">
+      <a class="name" href="#main">Fazal’s</a>
+      <nav aria-label="Main">
+        <a href="#studio">Draw a ring</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="making" id="making" aria-label="From a drawing to a finished ring">
+        <div class="stage">
+          <canvas class="ring" id="ring" role="img" aria-label="A gold ring with a blue sapphire. Drag to turn it."></canvas>
+          <svg class="pencil" id="pencil" viewBox="-1 -1 2 2" aria-hidden="true"></svg>
+
+          <div class="stop" data-stop>
+            <h1>From a line <br />to a ring</h1>
+            <div class="words">
+              <p>Fazal’s has made jewellery by hand in Negombo since 1971. Draw your own ring here, then send it to Faheem.</p>
+              <a class="button" href="#studio">Draw your ring</a>
+            </div>
+          </div>
+          <div class="stop" data-stop>
+            <h2>Start with <br />the stone</h2>
+            <p class="words">Fazal’s sources its gems directly. Ceylon sapphires, rubies and spinels are the speciality. Ask for the certificate with yours.</p>
+          </div>
+          <div class="stop" data-stop>
+            <h2>Choose how <br />it is held</h2>
+            <p class="words">On its own, in a circle of small stones, or with company on both sides.</p>
+          </div>
+          <div class="stop" data-stop>
+            <h2>One workshop <br />makes it all</h2>
+            <p class="words">The stone is set and the ring finished by hand in Fazal’s own workshop.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="studio" id="studio">
+        <figure class="sheet">
+          <canvas id="model" role="img" aria-labelledby="description"></canvas>
+          <svg id="drawing" viewBox="0 0 700 900" role="img" aria-labelledby="description" hidden></svg>
+          <div class="views" role="group" aria-label="View">
+            <button type="button" data-view="model" aria-pressed="true">Ring</button>
+            <button type="button" data-view="drawing" aria-pressed="false">Drawing</button>
+          </div>
+        </figure>
+
+        <form id="design" class="options">
+          <h2 data-rise>Draw your ring</h2>
+          <fieldset>
+            <legend>Stone</legend>
+            <div class="swatches">
+              <label><input type="radio" name="stone" value="blue" checked /><span style="--c: #2450c4">Blue sapphire</span></label>
+              <label><input type="radio" name="stone" value="pink" /><span style="--c: #e2609a">Pink sapphire</span></label>
+              <label><input type="radio" name="stone" value="yellow" /><span style="--c: #edbb2f">Yellow sapphire</span></label>
+              <label><input type="radio" name="stone" value="red" /><span style="--c: #b80f2c">Ruby</span></label>
+              <label><input type="radio" name="stone" value="spinel" /><span style="--c: #cc2d63">Spinel</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Shape</legend>
+            <div class="picks">
+              <label><input type="radio" name="cut" value="oval" checked /><span>Oval</span></label>
+              <label><input type="radio" name="cut" value="round" /><span>Round</span></label>
+              <label><input type="radio" name="cut" value="cushion" /><span>Cushion</span></label>
+              <label><input type="radio" name="cut" value="pear" /><span>Pear</span></label>
+              <label><input type="radio" name="cut" value="step" /><span>Emerald</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Setting</legend>
+            <div class="picks">
+              <label><input type="radio" name="setting" value="solitaire" /><span>Solitaire</span></label>
+              <label><input type="radio" name="setting" value="halo" checked /><span>Halo</span></label>
+              <label><input type="radio" name="setting" value="trilogy" /><span>Three stones</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Metal</legend>
+            <div class="picks">
+              <label><input type="radio" name="metal" value="yellow" checked /><span>Yellow gold</span></label>
+              <label><input type="radio" name="metal" value="white" /><span>White gold</span></label>
+              <label><input type="radio" name="metal" value="rose" /><span>Rose gold</span></label>
+              <label><input type="radio" name="metal" value="silver" /><span>Silver</span></label>
+            </div>
+          </fieldset>
+          <label class="slide">Stone length <output id="length-out"></output>
+            <input type="range" name="length" min="5" max="11" step="0.5" value="8" />
+          </label>
+          <label class="slide">Finger size <output id="size-out"></output>
+            <input type="range" name="size" min="4" max="10" step="0.5" value="6.5" aria-describedby="size-help" />
+          </label>
+          <p id="size-help">Not sure? Take a ring that fits and measure straight across the inside. <span id="inside"></span></p>
+          <p id="description" class="description" aria-live="polite"></p>
+          <div class="actions">
+            <button class="button" type="submit">Send to Fazal’s</button>
+            <button class="button plain" type="button" id="save">Save the drawing</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="made" id="made">
+        <p data-fill>Choose the stone first and build the piece around it. Flying home soon? Your ring can follow you, because Fazal’s ships worldwide.</p>
+      </section>
+
+      <section class="visit" id="visit">
+        <div>
+          <h2 data-rise>Sit down with Faheem</h2>
+          <p class="now" id="now"></p>
+          <p>184 Poruthota Road, Negombo 11500<br /><a href="https://www.google.com/maps?cid=15896795534935133479">Open in Google Maps</a></p>
+          <p>Phone and WhatsApp: +94 77 353 7840</p>
+          <p><a href="https://www.instagram.com/fazals.gemandjewellery/">See finished pieces on Instagram</a></p>
+          <p><a href="https://www.google.com/maps?cid=15896795534935133479">Rated 4.9 out of 5 from 79 Google reviews</a></p>
+        </div>
+        <table>
+          <caption>Opening hours</caption>
+          <tbody id="hours"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>Business details come from public listings, checked on 23 December 2026. Drawings are illustrations, not pieces in stock.</p>
+      <p>Designed by <a href="https://grittech.lk">GritTech</a>, Colombo.</p>
+    </footer>
+  </body>
+</html>

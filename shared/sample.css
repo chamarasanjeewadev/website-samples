@@ -1,0 +1,48 @@
+/* The strip and dialog that mark every page here as a GritTech sample. */
+.sample-bar {
+  position: relative;
+  z-index: 5;
+  background: #10151c;
+  color: #fff;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  padding: 0.6rem clamp(1rem, 4vw, 3.5rem);
+}
+.sample-bar a { color: inherit; text-underline-offset: 0.2em; }
+.sample-dialog {
+  width: min(30rem, calc(100vw - 2rem));
+  border: 0;
+  padding: 1.75rem;
+  color: #10151c;
+  background: #fff;
+  line-height: 1.5;
+}
+.sample-dialog::backdrop { background: rgb(10 16 24 / 0.55); }
+.sample-dialog h2 { font: inherit; font-weight: 700; font-size: 1.125rem; margin: 0 0 0.5rem; }
+.sample-dialog p { margin: 0 0 1rem; max-width: none; }
+.sample-dialog pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  margin: 0 0 1.25rem;
+  padding: 0.875rem 1rem;
+  background: #e3f6dd;
+}
+.sample-dialog button {
+  font: inherit;
+  font-weight: 600;
+  min-height: 2.75rem;
+  padding: 0 1.25rem;
+  border: 0;
+  color: #fff;
+  background: #10151c;
+  cursor: pointer;
+}
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+/* Headings whose words rise into place (motion.js). */
+.rise .mask { display: inline-block; overflow: clip; overflow-clip-margin: 0.05em; padding-block: 0.12em 0.22em; margin-block: -0.12em -0.22em; vertical-align: top; }
+.rise .word { display: inline-block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(0.16, 1, 0.3, 1); transition-delay: calc(var(--i) * 70ms); }
+.risen .word { transform: none; }
