@@ -1,5 +1,5 @@
 export const english = {
-  title: 'Got a stone? Show it to Nalin.',
+  title: 'A fair price for a fine stone.',
   lede: 'Enter its length, width and depth. See roughly what it weighs, then send it to Nalin on WhatsApp with a photo.',
   start: 'Estimate its weight',
   weigh: 'What does your stone weigh?',

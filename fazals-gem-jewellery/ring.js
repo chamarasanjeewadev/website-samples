@@ -189,7 +189,7 @@ export function drawRing({ stone, cut, setting, metal, length, inside }) {
   for (const s of [-1, 1]) front.push(leg(s * w * 0.3, s * w * 0.93, girdleY))
 
   /* Measurements */
-  const note = 'font-family="Figtree, system-ui, sans-serif" font-size="19" fill="#0d3b3c"'
+  const note = 'font-family="Jost, system-ui, sans-serif" font-size="19" fill="#0d3b3c"'
   const right = cx + ((halo ? width / 2 + 1.5 : side ? 0 : width / 2) * MM || sideX + (sideW / 2) * MM) + 26
   const half = (length / 2) * MM
   const marks = `
