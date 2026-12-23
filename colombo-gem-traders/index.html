@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Colombo Gem Traders, Galle: cut your own gemstone (sample by GritTech)</title>
+    <meta name="description" content="A sample website design by GritTech for the gem workshop at Colombo Gem Traders in Galle." />
+    <meta name="theme-color" content="#d5e6de" />
+    <link rel="preload" href="../shared/fonts/bricolage-grotesque-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../shared/sample.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <div class="sample-bar">Sample design by <a href="https://grittech.lk">GritTech</a>. This is not the official website of Colombo Gem Traders.</div>
+
+    <header class="top">
+      <a class="name" href="#main">Colombo Gem Traders</a>
+      <nav aria-label="Main">
+        <a href="#workshop">The workshop</a>
+        <a href="#market">Gem market</a>
+        <a href="#find">Find us</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="pitch">
+          <h1>Cut your own gemstone in Galle</h1>
+          <p>Start with a rough stone. Work it with local cutters and polishers. Take the finished gem home with its certificate.</p>
+          <a class="button" href="#book">Plan your workshop</a>
+        </div>
+
+        <div class="bench">
+          <div class="lap" aria-hidden="true"></div>
+          <canvas id="gem" role="img" aria-label="Illustration of a gemstone being cut from rough to polished"></canvas>
+        </div>
+
+        <div class="controls">
+          <label class="visually-hidden" for="cutting">Cut the stone from rough to polished</label>
+          <input id="cutting" type="range" min="0" max="100" value="100" step="0.5" />
+          <div class="stages" id="stages">
+            <button type="button" data-at="0">Rough</button>
+            <button type="button" data-at="33">Shape</button>
+            <button type="button" data-at="67">Facet</button>
+            <button type="button" data-at="100">Polish</button>
+          </div>
+          <p id="caption" aria-live="polite"></p>
+          <fieldset class="shapes">
+            <legend>Finished shape</legend>
+            <label><input type="radio" name="shape" value="round" checked /><span>Round</span></label>
+            <label><input type="radio" name="shape" value="oval" /><span>Oval</span></label>
+            <label><input type="radio" name="shape" value="cushion" /><span>Cushion</span></label>
+            <label><input type="radio" name="shape" value="pear" /><span>Pear</span></label>
+            <label><input type="radio" name="shape" value="step" /><span>Emerald cut</span></label>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="day" id="workshop">
+        <h2>About three hours, in five stops</h2>
+        <ol>
+          <li><h3>The office</h3><p>Meet Lafir and Ismath, look at rough and finished stones, and choose the shape you want.</p></li>
+          <li><h3>The cutter’s home</h3><p>See how flat faces go on one by one, then try it on your own stone.</p></li>
+          <li><h3>The polisher’s home</h3><p>The same faces again on a finer wheel, until they turn from frosted to clear.</p></li>
+          <li><h3>The gem market</h3><p>Sit at a table while local sellers bring stones to you.</p></li>
+          <li><h3>Your gem</h3><p>Collect the finished stone and its certificate. Afternoon visits may finish the next day.</p></li>
+        </ol>
+      </section>
+
+      <section class="market" id="market">
+        <div>
+          <h2>Two dealers on your side of the table</h2>
+          <p>Lafir and Ismath run Colombo Gem Traders together. At the market they tell you what a stone is, whether it is any good and what it should cost. There is no need to buy anything.</p>
+          <p>If you do buy, ask for the stone to be tested first. They can take you to have it checked.</p>
+        </div>
+        <ul class="proof">
+          <li><a href="https://www.google.com/maps?cid=13129759254083414648"><strong>5.0</strong> from 105 Google reviews</a></li>
+          <li><a href="https://www.youtube.com/@colombogemtraders"><strong>1,800</strong> gem videos on YouTube</a></li>
+        </ul>
+      </section>
+
+      <section class="book" id="book">
+        <h2>Plan your workshop</h2>
+        <form id="booking">
+          <label>Day<input type="date" name="day" required /></label>
+          <label>Time
+            <select name="time"><option value="in the morning">Morning</option><option value="in the afternoon">Afternoon</option></select>
+          </label>
+          <label>People
+            <select name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+          </label>
+          <label>Shape
+            <select name="shape">
+              <option value="round">Round</option><option value="oval">Oval</option><option value="cushion">Cushion</option>
+              <option value="pear">Pear</option><option value="step">Emerald cut</option>
+            </select>
+          </label>
+          <label>Staying at<input name="stay" placeholder="Hotel or area" autocomplete="off" /></label>
+          <button class="button" type="submit">Ask on WhatsApp</button>
+        </form>
+      </section>
+
+      <section class="find" id="find">
+        <h2>Before you come</h2>
+        <dl>
+          <div><dt>Address</dt><dd>188/A Kurunduwatta, Galle 80280<br /><a href="https://www.google.com/maps?cid=13129759254083414648">Open in Google Maps</a></dd></div>
+          <div><dt>Appointments</dt><dd>Message first, so someone is at the office to meet you.</dd></div>
+          <div><dt>Language</dt><dd>English</dd></div>
+          <div><dt>What to wear</dt><dd>You will visit family homes in a mostly Muslim neighbourhood, so cover shoulders and knees.</dd></div>
+          <div><dt>Phone and WhatsApp</dt><dd>+94 72 300 2956</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <p>Business details come from public listings, checked on 23 December 2026. The gem on this page is a computer drawing, not a stone for sale.</p>
+      <p>Designed by <a href="https://grittech.lk">GritTech</a>, Colombo.</p>
+    </footer>
+  </body>
+</html>
